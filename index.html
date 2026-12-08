@@ -3,194 +3,442 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Napoléon · Maison de literie</title>
-<meta name="description" content="Napoléon, maison de literie française. Matelas en crin de cheval, laine mérinos et latex naturel. Dormez comme un empereur.">
+<title>Napoléon · Maison de literie française</title>
+<meta name="description" content="Napoléon, maison de literie française. Matelas montés à la main en crin de cheval, laine mérinos et latex naturel. Trois modèles, aucun compromis. Dormez comme un empereur.">
+<meta name="theme-color" content="#0F1626">
+<meta property="og:title" content="Napoléon · Maison de literie française">
+<meta property="og:description" content="Sept couches de matières nobles, montées à la main. Dormez comme un empereur.">
+<link rel="icon" href="assets/img/abeille.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-body{margin:0;background:#F3EFE6}
-a{color:#121A2B;text-decoration:none}a:hover{color:#7A5C24}
-input{font-family:inherit}
-</style>
-<style>html{scroll-behavior:smooth}*{box-sizing:border-box}</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-<div style="font-family: 'Jost', sans-serif; color: #121A2B; background: #F3EFE6; font-weight: 400">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="bee" viewBox="0 0 64 64">
+    <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+      <g id="bee-half">
+        <path d="M33.5 11.5C35 8 37 6 39.5 5"/>
+        <path d="M35.5 21C42 12 51 6.5 55.5 9.5C58.5 15 49 23.5 36.5 24.5Z"/>
+        <path d="M36.5 26.5C44 26 53 29.5 52.5 35.5C48.5 39.5 41 33.5 36.5 28.5Z"/>
+        <path d="M36 25.5L42 30.5L41 37"/>
+        <path d="M35 30L39.5 37.5L38 43"/>
+      </g>
+      <use href="#bee-half" transform="matrix(-1 0 0 1 64 0)"/>
+    </g>
+    <g fill="currentColor">
+      <circle cx="32" cy="14.5" r="3.6"/>
+      <ellipse cx="32" cy="23" rx="4.6" ry="5.2"/>
+      <path d="M32 28.5C37.5 30.5 38.6 42 32 57C25.4 42 26.5 30.5 32 28.5Z"/>
+    </g>
+    <path d="M27.6 35.5H36.4M27.4 41.5H36.6M28.6 47.5H35.4" stroke="var(--bee-cut, #0F1626)" stroke-width="1.4" fill="none"/>
+  </symbol>
+</svg>
 
-<div style="background: #0B1120; color: #D9C9A3; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; text-align: center; padding: 11px 20px">Livraison en gants blancs offerte · 100 nuits d'essai · Paiement en 10 fois sans frais</div>
+<a class="skip" href="#contenu">Aller au contenu</a>
 
-<header style="background: #121A2B; color: #F3EFE6; border-bottom: 1px solid rgba(217,201,163,0.18)">
-<div style="max-width: 1280px; margin: 0 auto; padding: 22px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
-<nav aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 32px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase">
-<a href="#collection" style="color: #F3EFE6">Collection</a>
-<a href="#anatomie" style="color: #F3EFE6">Savoir-faire</a>
-<a href="#rituel" style="color: #F3EFE6">Le rituel</a>
-</nav>
-<a href="#top" style="color: #F3EFE6; font-family: 'Bodoni Moda', serif; font-size: 30px; letter-spacing: 0.32em; padding-left: 0.32em">NAPOLÉON</a>
-<div style="display: flex; gap: 28px; align-items: center; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase">
-<a href="#conseiller" style="color: #F3EFE6">Showroom privé</a>
-<a href="#configurer" style="color: #121A2B; background: #D9C9A3; padding: 12px 20px">Panier (0)</a>
-</div>
-</div>
+<!-- ============ EN-TÊTE ============ -->
+<header class="head" data-head>
+  <div class="head__bar">
+    <p class="ticker" aria-live="off">
+      <span>Livraison en gants blancs offerte</span>
+      <span>100 nuits d’essai</span>
+      <span>Paiement en 10&nbsp;fois sans frais</span>
+    </p>
+  </div>
+  <div class="head__main">
+    <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" data-burger><span></span><span></span></button>
+    <nav class="head__nav" aria-label="Principal">
+      <a href="#collection">La collection</a>
+      <a href="#anatomie">Savoir-faire</a>
+      <a href="#rituel">Le rituel</a>
+    </nav>
+    <a class="logo" href="#top" aria-label="Napoléon, retour en haut">
+      <svg class="logo__bee"><use href="#bee"/></svg>
+      <span class="logo__word">NAPOLÉON</span>
+    </a>
+    <div class="head__tools">
+      <a class="head__link" href="#conseiller">Showroom privé</a>
+      <button class="bag" type="button" data-open-cart aria-label="Ouvrir le panier">
+        <span>Panier</span><span class="bag__count" data-cart-count>0</span>
+      </button>
+    </div>
+  </div>
 </header>
 
-<section id="top" style="background: #121A2B; color: #F3EFE6">
-<div style="max-width: 1280px; margin: 0 auto; padding: 96px 40px 110px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
-<div style="flex: 1 1 480px; min-width: 0">
-<p style="margin: 0 0 28px; font-size: 12px; letter-spacing: 0.32em; text-transform: uppercase; color: #D9C9A3">Maison de literie · Conçue en France</p>
-<h1 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(52px, 6.4vw, 96px); line-height: 1.02; letter-spacing: -0.01em">Dormez comme<br><span style="font-style: italic; color: #D9C9A3">un empereur.</span></h1>
-<p style="margin: 32px 0 0; max-width: 470px; font-size: 18px; line-height: 1.7; font-weight: 300; color: #C9CCD4">Sept couches de matières nobles, montées à la main et tendues sous un coutil damassé. Un matelas qui ne se remarque pas le premier soir. Il se remarque quand on ne peut plus dormir ailleurs.</p>
-<div style="margin-top: 44px; display: flex; flex-wrap: wrap; gap: 16px">
-<a href="#configurer" style="background: #D9C9A3; color: #121A2B; padding: 18px 34px; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500">Composer mon matelas</a>
-<a href="#conseiller" style="border: 1px solid rgba(243,239,230,0.4); color: #F3EFE6; padding: 17px 34px; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase">Essayer en showroom</a>
-</div>
+<div class="menu" data-menu aria-hidden="true">
+  <nav aria-label="Menu mobile">
+    <a href="#collection"><i>I</i>La collection</a>
+    <a href="#anatomie"><i>II</i>Savoir-faire</a>
+    <a href="#configurer"><i>III</i>Composer</a>
+    <a href="#rituel"><i>IV</i>Le rituel</a>
+    <a href="#conseiller"><i>V</i>Showroom privé</a>
+  </nav>
+  <p class="menu__foot">Dormez comme un empereur.</p>
 </div>
 
-<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 0; padding: 20px 0" aria-hidden="true">
-<div style="height: 34px; margin: 0 24px; background: #E9E1D0; border-radius: 18px 18px 4px 4px; background-image: radial-gradient(circle at 50% 50%, #CDBF9F 1.6px, transparent 2px); background-size: 46px 34px"></div>
-<div style="height: 26px; margin: 0 18px; background: #F4F0E8; border-top: 1px solid #CDBF9F"></div>
-<div style="height: 30px; margin: 0 18px; background: #6E5A3C; background-image: repeating-linear-gradient(100deg, rgba(0,0,0,0.25) 0 2px, transparent 2px 7px)"></div>
-<div style="height: 40px; margin: 0 18px; background: #E8D9A8; background-image: radial-gradient(circle, rgba(140,110,50,0.35) 2px, transparent 2.5px); background-size: 12px 12px"></div>
-<div style="height: 96px; margin: 0 18px; background: #1A2438; background-image: radial-gradient(ellipse 14px 40px at 50% 50%, #3A4A68 60%, transparent 64%); background-size: 32px 96px; border-top: 2px solid #D9C9A3; border-bottom: 2px solid #D9C9A3"></div>
-<div style="height: 28px; margin: 0 18px; background: #F4F0E8"></div>
-<div style="height: 22px; margin: 0 24px; background: #E9E1D0; border-radius: 4px 4px 18px 18px"></div>
-<div style="margin-top: 24px; display: flex; justify-content: space-between; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #8E94A3">
-<span>Coupe · L'Empereur</span><span>34 cm</span>
-</div>
-</div>
-</div>
+<main id="contenu">
+
+<!-- ============ HÉRO ============ -->
+<section class="hero" id="top">
+  <div class="hero__grid wrap">
+    <div class="hero__copy">
+      <p class="eyebrow eyebrow--gilt"><svg class="eyebrow__bee"><use href="#bee"/></svg>Maison de literie · Conçue en France</p>
+      <h1 class="hero__title">
+        <span class="line"><span>Dormez</span></span>
+        <span class="line"><span>comme</span></span>
+        <span class="line"><em>un empereur.</em></span>
+      </h1>
+      <p class="hero__lede">Sept couches de matières nobles, montées à la main et tendues sous un coutil damassé. Un matelas qui ne se remarque pas le premier soir. Il se remarque quand on ne peut plus dormir ailleurs.</p>
+      <div class="hero__cta">
+        <a class="btn btn--gilt" href="#configurer"><span>Composer mon matelas</span></a>
+        <a class="link-arrow link-arrow--light" href="#conseiller">Réserver un essai privé</a>
+      </div>
+    </div>
+    <figure class="hero__art" aria-label="Vue éclatée de L’Empereur : sept couches superposées">
+      <div class="stack stack--dark is-compact" data-stack="hero"></div>
+      <figcaption class="hero__caption">
+        <span>Fig. I — L’Empereur, vue éclatée</span>
+        <span>34&nbsp;cm · 7&nbsp;couches</span>
+      </figcaption>
+    </figure>
+  </div>
+  <dl class="hero__facts wrap">
+    <div><dt>100 nuits</dt><dd>pour l’adopter, ou nous le reprenons</dd></div>
+    <div><dt>15 ans</dt><dd>de garantie sur la structure</dd></div>
+    <div><dt>Gants blancs</dt><dd>installation et reprise de l’ancien</dd></div>
+    <div><dt>Sur mesure</dt><dd>toutes dimensions, sur demande</dd></div>
+  </dl>
 </section>
 
-<section style="border-bottom: 1px solid #DDD5C3">
-<div style="max-width: 1280px; margin: 0 auto; padding: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
-<div><p style="margin: 0; font-family: 'Bodoni Moda', serif; font-size: 30px">100 nuits</p><p style="margin: 6px 0 0; font-size: 14px; color: #5A6070">pour l'adopter, ou nous le reprenons</p></div>
-<div><p style="margin: 0; font-family: 'Bodoni Moda', serif; font-size: 30px">15 ans</p><p style="margin: 6px 0 0; font-size: 14px; color: #5A6070">de garantie sur la structure</p></div>
-<div><p style="margin: 0; font-family: 'Bodoni Moda', serif; font-size: 30px">Gants blancs</p><p style="margin: 6px 0 0; font-size: 14px; color: #5A6070">installation et reprise de l'ancien</p></div>
-<div><p style="margin: 0; font-family: 'Bodoni Moda', serif; font-size: 30px">Sur mesure</p><p style="margin: 6px 0 0; font-size: 14px; color: #5A6070">toutes dimensions, sur demande</p></div>
-</div>
+<!-- ============ MANIFESTE ============ -->
+<section class="manifesto wrap" aria-labelledby="manifeste-titre">
+  <p class="eyebrow" id="manifeste-titre">Manifeste</p>
+  <p class="manifesto__text" data-reveal>
+    Nous ne faisons que <em>trois</em> matelas. Au-delà, on commence à faire des concessions. Pas de mousse cachée sous un beau tissu&nbsp;: du crin, de la laine, du latex, des ressorts qui travaillent un par un — et des mains pour assembler le tout.
+  </p>
+  <div class="manifesto__sign" data-reveal>
+    <svg><use href="#bee"/></svg>
+    <span>La maison Napoléon</span>
+  </div>
 </section>
 
-<section id="collection" style="max-width: 1280px; margin: 0 auto; padding: 120px 40px 40px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 56px">
-<div>
-<p style="margin: 0 0 18px; font-size: 12px; letter-spacing: 0.32em; text-transform: uppercase; color: #7A5C24">La collection</p>
-<h2 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(38px, 4vw, 60px); line-height: 1.08">Trois matelas.<br>Aucun compromis.</h2>
-</div>
-<p style="margin: 0; max-width: 400px; font-size: 16px; line-height: 1.7; color: #4A5060">Nous n'en faisons que trois, parce qu'au-delà, on commence à faire des concessions. Chacun porte le nom d'une victoire.</p>
+<div class="materials" aria-hidden="true">
+  <div class="materials__track">
+    <span>Crin de cheval</span><i>✦</i><span>Laine mérinos</span><i>✦</i><span>Latex naturel</span><i>✦</i><span>Soie</span><i>✦</i><span>Coutil damassé</span><i>✦</i><span>Ressorts ensachés</span><i>✦</i>
+    <span>Crin de cheval</span><i>✦</i><span>Laine mérinos</span><i>✦</i><span>Latex naturel</span><i>✦</i><span>Soie</span><i>✦</i><span>Coutil damassé</span><i>✦</i><span>Ressorts ensachés</span><i>✦</i>
+  </div>
 </div>
 
-<div id="configurer" data-models style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
-
-</div>
-
-<div style="margin-top: 24px; background: #FFFDF8; border: 1px solid #DDD5C3; padding: 40px 36px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
-<div style="flex: 1 1 420px; min-width: 0">
-<p style="margin: 0 0 16px; font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: #5A6070">Dimensions · <span data-cur></span></p>
-<div data-sizes style="display: flex; flex-wrap: wrap; gap: 10px"></div>
-</div>
-<div style="display: flex; align-items: center; gap: 32px; flex-wrap: wrap">
-<div>
-<p style="margin: 0; font-family: 'Bodoni Moda', serif; font-size: 48px; line-height: 1"><span data-price></span></p>
-<p style="margin: 8px 0 0; font-size: 13px; color: #5A6070">ou 10 × <span data-monthly></span> sans frais · livraison offerte</p>
-</div>
-<a href="#conseiller" style="background: #121A2B; color: #F3EFE6; padding: 20px 36px; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500">Ajouter au panier</a>
-</div>
-</div>
+<!-- ============ COLLECTION ============ -->
+<section class="collection wrap" id="collection" aria-labelledby="collection-titre">
+  <header class="sec-head">
+    <div>
+      <p class="eyebrow">La collection</p>
+      <h2 class="h2" id="collection-titre">Trois matelas.<br><em>Aucun compromis.</em></h2>
+    </div>
+    <p class="sec-head__aside">Chacun porte le nom d’une victoire. Chacun se distingue par ce qu’il a dedans — pas par ce qu’il montre.</p>
+  </header>
+  <div class="models" data-models></div>
 </section>
 
-<section id="anatomie" style="max-width: 1280px; margin: 0 auto; padding: 120px 40px">
-<div style="display: flex; flex-wrap: wrap; gap: 72px">
-<div style="flex: 1 1 380px; min-width: 0">
-<p style="margin: 0 0 18px; font-size: 12px; letter-spacing: 0.32em; text-transform: uppercase; color: #7A5C24">Anatomie</p>
-<h2 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(38px, 4vw, 56px); line-height: 1.1">Ce qu'il y a dedans compte plus que ce qu'on voit.</h2>
-<p style="margin: 28px 0 0; font-size: 16px; line-height: 1.75; color: #4A5060">Les grandes marques cachent la mousse sous un beau tissu. Nous montrons chaque couche, parce que nous n'avons rien à cacher.</p>
-</div>
-<ol style="flex: 1 1 520px; min-width: 0; list-style: none; margin: 0; padding: 0; border-top: 1px solid #C9BFA9">
-<li style="display: flex; gap: 28px; padding: 24px 0; border-bottom: 1px solid #DDD5C3"><span style="font-family: 'Bodoni Moda', serif; font-size: 22px; color: #7A5C24; width: 36px">I</span><div><p style="margin: 0; font-size: 18px; font-weight: 500">Coutil damassé soie et laine</p><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.6; color: #5A6070">Tissé jacquard, capitonné à la main. Frais l'été, doux l'hiver.</p></div></li>
-<li style="display: flex; gap: 28px; padding: 24px 0; border-bottom: 1px solid #DDD5C3"><span style="font-family: 'Bodoni Moda', serif; font-size: 22px; color: #7A5C24; width: 36px">II</span><div><p style="margin: 0; font-size: 18px; font-weight: 500">Laine mérinos</p><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.6; color: #5A6070">Régule la température et évacue l'humidité toute la nuit.</p></div></li>
-<li style="display: flex; gap: 28px; padding: 24px 0; border-bottom: 1px solid #DDD5C3"><span style="font-family: 'Bodoni Moda', serif; font-size: 22px; color: #7A5C24; width: 36px">III</span><div><p style="margin: 0; font-size: 18px; font-weight: 500">Crin de cheval</p><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.6; color: #5A6070">La matière des lits royaux. Ressort naturel, aération permanente.</p></div></li>
-<li style="display: flex; gap: 28px; padding: 24px 0; border-bottom: 1px solid #DDD5C3"><span style="font-family: 'Bodoni Moda', serif; font-size: 22px; color: #7A5C24; width: 36px">IV</span><div><p style="margin: 0; font-size: 18px; font-weight: 500">Latex 100 % naturel</p><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.6; color: #5A6070">Un accueil enveloppant, sans la sensation d'enfoncement de la mousse.</p></div></li>
-<li style="display: flex; gap: 28px; padding: 24px 0; border-bottom: 1px solid #DDD5C3"><span style="font-family: 'Bodoni Moda', serif; font-size: 22px; color: #7A5C24; width: 36px">V</span><div><p style="margin: 0; font-size: 18px; font-weight: 500">Ressorts ensachés, 7 zones</p><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.6; color: #5A6070">Chaque ressort travaille seul : épaules, reins, jambes, chacun son soutien.</p></div></li>
-</ol>
-</div>
+<!-- ============ L'EMPEREUR ============ -->
+<section class="flagship" aria-labelledby="flagship-titre">
+  <div class="flagship__inner wrap">
+    <div class="flagship__left">
+      <div class="flagship__mark" aria-hidden="true">
+        <span class="flagship__n">N°</span>
+        <span class="flagship__num">001</span>
+      </div>
+      <p class="flagship__cert"><svg aria-hidden="true"><use href="#bee"/></svg>Numéro de série · Certificat de la maison</p>
+    </div>
+    <div class="flagship__copy">
+      <p class="eyebrow eyebrow--gilt">Pièce maîtresse</p>
+      <h2 class="h2" id="flagship-titre">L’Empereur est <em>numéroté.</em></h2>
+      <p>Double crin, soie et laine, ressorts sept zones. Chaque pièce est montée à la main, porte son numéro et l’accompagne d’un certificat. On ne le produit pas&nbsp;: on le compose.</p>
+      <ul class="flagship__list">
+        <li><span>Hauteur</span><span>34&nbsp;cm</span></li>
+        <li><span>Couches</span><span>Sept</span></li>
+        <li><span>Accueil</span><span>Enveloppant</span></li>
+        <li><span>Dès</span><span data-from="empereur"></span></li>
+      </ul>
+      <a class="btn btn--gilt" href="#configurer" data-pick="2"><span>Composer L’Empereur</span></a>
+    </div>
+  </div>
 </section>
 
-<section style="background: #121A2B; color: #F3EFE6">
-<div style="max-width: 1080px; margin: 0 auto; padding: 130px 40px; text-align: center">
-<p style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(34px, 4.2vw, 62px); line-height: 1.2">Le vrai luxe ne se voit pas.<br><span style="font-style: italic; color: #D9C9A3">Il se ressent à trois heures du matin.</span></p>
-<p style="margin: 40px 0 0; font-size: 12px; letter-spacing: 0.32em; text-transform: uppercase; color: #8E94A3">La maison Napoléon</p>
-</div>
+<!-- ============ ANATOMIE ============ -->
+<section class="anatomy" id="anatomie" aria-labelledby="anatomie-titre">
+  <div class="wrap">
+    <header class="sec-head">
+      <div>
+        <p class="eyebrow">Anatomie</p>
+        <h2 class="h2" id="anatomie-titre">Ce qu’il y a dedans compte plus<br>que ce qu’on <em>voit.</em></h2>
+      </div>
+      <p class="sec-head__aside">Les grandes marques cachent la mousse sous un beau tissu. Nous montrons chaque couche, parce que nous n’avons rien à cacher.</p>
+    </header>
+
+    <div class="anatomy__body">
+      <div class="anatomy__visual">
+        <div class="seg" role="radiogroup" aria-label="Voir la coupe de" data-anat-models></div>
+        <div class="stack stack--light is-compact" data-stack="anatomy"></div>
+        <p class="anatomy__hint">Survolez ou sélectionnez une couche</p>
+      </div>
+      <ol class="layers" data-layers></ol>
+    </div>
+  </div>
 </section>
 
-<section id="rituel" style="max-width: 1280px; margin: 0 auto; padding: 120px 40px">
-<p style="margin: 0 0 18px; font-size: 12px; letter-spacing: 0.32em; text-transform: uppercase; color: #7A5C24">Le rituel</p>
-<h2 style="margin: 0 0 64px; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(38px, 4vw, 56px); line-height: 1.1">On ne vend pas un matelas.<br>On vous installe.</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px">
-<div style="border-top: 1px solid #121A2B; padding-top: 24px"><p style="margin: 0; font-family: 'Bodoni Moda', serif; font-size: 44px; color: #7A5C24">01</p><p style="margin: 16px 0 0; font-size: 19px; font-weight: 500">L'essai privé</p><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.65; color: #5A6070">En showroom sur rendez-vous, ou un conseiller vient chez vous avec les échantillons.</p></div>
-<div style="border-top: 1px solid #121A2B; padding-top: 24px"><p style="margin: 0; font-family: 'Bodoni Moda', serif; font-size: 44px; color: #7A5C24">02</p><p style="margin: 16px 0 0; font-size: 19px; font-weight: 500">La livraison</p><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.65; color: #5A6070">Deux livreurs, gants blancs, installation dans la chambre. L'ancien matelas repart avec eux.</p></div>
-<div style="border-top: 1px solid #121A2B; padding-top: 24px"><p style="margin: 0; font-family: 'Bodoni Moda', serif; font-size: 44px; color: #7A5C24">03</p><p style="margin: 16px 0 0; font-size: 19px; font-weight: 500">Les 100 nuits</p><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.65; color: #5A6070">Le corps met trois semaines à s'habituer. Prenez le temps. S'il ne vous convient pas, nous le reprenons.</p></div>
-<div style="border-top: 1px solid #121A2B; padding-top: 24px"><p style="margin: 0; font-family: 'Bodoni Moda', serif; font-size: 44px; color: #7A5C24">04</p><p style="margin: 16px 0 0; font-size: 19px; font-weight: 500">L'entretien</p><p style="margin: 10px 0 0; font-size: 15px; line-height: 1.65; color: #5A6070">Un rappel tous les six mois pour le retourner, et 15 ans de garantie sur la structure.</p></div>
-</div>
+<!-- ============ CITATION ============ -->
+<section class="quote" aria-label="Citation">
+  <div class="wrap">
+    <svg class="quote__bee" aria-hidden="true"><use href="#bee"/></svg>
+    <p class="quote__text" data-reveal>Le vrai luxe ne se voit pas.<br><em>Il se ressent à trois heures du matin.</em></p>
+    <p class="eyebrow eyebrow--muted">La maison Napoléon</p>
+  </div>
 </section>
 
-<section id="conseiller" style="background: #E9E2D3">
-<div style="max-width: 1280px; margin: 0 auto; padding: 110px 40px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
-<div style="flex: 1 1 420px; min-width: 0">
-<p style="margin: 0 0 18px; font-size: 12px; letter-spacing: 0.32em; text-transform: uppercase; color: #7A5C24">Conseiller privé</p>
-<h2 style="margin: 0; font-family: 'Bodoni Moda', serif; font-weight: 400; font-size: clamp(36px, 3.6vw, 52px); line-height: 1.12">Un matelas à ce prix, ça s'essaie. On vous rappelle.</h2>
-<p style="margin: 24px 0 0; font-size: 16px; line-height: 1.7; color: #4A5060">Un conseiller vous rappelle sous 24 h pour comprendre votre sommeil, votre morphologie et votre lit, puis organise l'essai.</p>
-</div>
-<form style="flex: 1 1 440px; min-width: 0; background: #FFFDF8; padding: 40px; display: flex; flex-direction: column; gap: 20px">
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #4A5060">Nom<input type="text" style="height: 50px; border: 1px solid #C9BFA9; background: #FFFDF8; padding: 0 16px; font-size: 16px; color: #121A2B"></label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #4A5060">Téléphone<input type="tel" style="height: 50px; border: 1px solid #C9BFA9; background: #FFFDF8; padding: 0 16px; font-size: 16px; color: #121A2B"></label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #4A5060">Ville<input type="text" style="height: 50px; border: 1px solid #C9BFA9; background: #FFFDF8; padding: 0 16px; font-size: 16px; color: #121A2B"></label>
-<button type="button" style="margin-top: 8px; min-height: 58px; background: #121A2B; color: #F3EFE6; border: 0; font-family: inherit; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; cursor: pointer">Être rappelé</button>
-</form>
-</div>
+<!-- ============ CONFIGURATEUR ============ -->
+<section class="config" id="configurer" aria-labelledby="config-titre">
+  <div class="wrap config__grid">
+    <div class="config__stage">
+      <div class="config__stage-in">
+        <p class="eyebrow">Votre composition</p>
+        <div class="config__plan" data-plan></div>
+        <div class="stack stack--light stack--small" data-stack="config"></div>
+      </div>
+    </div>
+
+    <div class="config__panel">
+      <h2 class="h2" id="config-titre">Composer <em>le vôtre.</em></h2>
+
+      <fieldset class="step">
+        <legend><span class="step__n">01</span>Le modèle</legend>
+        <div class="choices" data-choice-models></div>
+      </fieldset>
+
+      <fieldset class="step">
+        <legend><span class="step__n">02</span>Les dimensions <span class="step__note">en centimètres</span></legend>
+        <div class="sizes" data-choice-sizes></div>
+      </fieldset>
+
+      <div class="summary">
+        <div class="summary__row">
+          <span class="summary__label" data-sum-label></span>
+          <span class="summary__price" data-sum-price></span>
+        </div>
+        <p class="summary__sub" data-sum-sub></p>
+        <button class="btn btn--ink btn--block" type="button" data-add><span>Ajouter au panier</span></button>
+        <ul class="summary__perks">
+          <li>Livraison et installation offertes</li>
+          <li>Reprise de l’ancien matelas</li>
+          <li>100 nuits pour changer d’avis</li>
+        </ul>
+      </div>
+    </div>
+  </div>
 </section>
 
-<footer style="background: #0B1120; color: #8E94A3">
-<div style="max-width: 1280px; margin: 0 auto; padding: 72px 40px 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px">
-<div>
-<p style="margin: 0; font-family: 'Bodoni Moda', serif; font-size: 28px; letter-spacing: 0.32em; color: #F3EFE6">NAPOLÉON</p>
-<p style="margin: 12px 0 0; font-size: 14px; color: #D9C9A3; font-style: italic; font-family: 'Bodoni Moda', serif">Dormez comme un empereur.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 56px; font-size: 14px; line-height: 2">
-<div style="display: flex; flex-direction: column"><a href="#collection" style="color: #C9CCD4">Collection</a><a href="#anatomie" style="color: #C9CCD4">Savoir-faire</a><a href="#rituel" style="color: #C9CCD4">Livraison et essai</a></div>
-<div style="display: flex; flex-direction: column"><a href="#conseiller" style="color: #C9CCD4">Showroom privé</a><a href="#conseiller" style="color: #C9CCD4">Contact</a><a href="#top" style="color: #C9CCD4">Mentions légales</a></div>
-</div>
-</div>
-<div style="max-width: 1280px; margin: 0 auto; padding: 24px 40px 40px; border-top: 1px solid #1E2740; font-size: 12px; letter-spacing: 0.12em">© 2026 Napoléon · Une maison du Groupe Cohesif</div>
+<!-- ============ COMPARATIF ============ -->
+<section class="compare wrap" aria-labelledby="compare-titre">
+  <header class="sec-head sec-head--tight">
+    <div>
+      <p class="eyebrow">Comparer</p>
+      <h2 class="h2" id="compare-titre">Côte à côte.</h2>
+    </div>
+  </header>
+  <div class="compare__scroll">
+    <table class="compare__table">
+      <thead>
+        <tr><th scope="col"><span class="sr">Caractéristique</span></th><th scope="col">Le Consul</th><th scope="col">L’Austerlitz</th><th scope="col">L’Empereur</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Accueil</th><td>Ferme</td><td>Équilibré</td><td>Enveloppant</td></tr>
+        <tr><th scope="row">Hauteur</th><td>26&nbsp;cm</td><td>30&nbsp;cm</td><td>34&nbsp;cm</td></tr>
+        <tr><th scope="row">Couches</th><td>Cinq</td><td>Six</td><td>Sept</td></tr>
+        <tr><th scope="row">Crin de cheval</th><td class="no">—</td><td>Simple</td><td>Double</td></tr>
+        <tr><th scope="row">Coutil</th><td>Damassé</td><td>Damassé, capitonné main</td><td>Soie et laine, capitonné main</td></tr>
+        <tr><th scope="row">Latex naturel · Laine mérinos</th><td>✓</td><td>✓</td><td>✓</td></tr>
+        <tr><th scope="row">Ressorts ensachés</th><td>✓</td><td>✓</td><td>7 zones</td></tr>
+        <tr><th scope="row">Pièce numérotée</th><td class="no">—</td><td class="no">—</td><td>✓</td></tr>
+        <tr><th scope="row">Garantie structure</th><td>15 ans</td><td>15 ans</td><td>15 ans</td></tr>
+        <tr class="compare__price"><th scope="row">En 160 × 200</th><td data-p160="0"></td><td data-p160="1"></td><td data-p160="2"></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ RITUEL ============ -->
+<section class="ritual" id="rituel" aria-labelledby="rituel-titre">
+  <div class="wrap">
+    <header class="sec-head">
+      <div>
+        <p class="eyebrow eyebrow--gilt">Le rituel</p>
+        <h2 class="h2" id="rituel-titre">On ne vend pas un matelas.<br><em>On vous installe.</em></h2>
+      </div>
+    </header>
+    <ol class="ritual__steps">
+      <li data-reveal>
+        <span class="ritual__n">I</span>
+        <h3>L’essai privé</h3>
+        <p>En showroom sur rendez-vous, ou un conseiller vient chez vous avec les échantillons.</p>
+      </li>
+      <li data-reveal>
+        <span class="ritual__n">II</span>
+        <h3>La livraison</h3>
+        <p>Deux livreurs, gants blancs, installation dans la chambre. L’ancien matelas repart avec eux.</p>
+      </li>
+      <li data-reveal>
+        <span class="ritual__n">III</span>
+        <h3>Les 100 nuits</h3>
+        <p>Le corps met trois semaines à s’habituer. Prenez le temps. S’il ne vous convient pas, nous le reprenons.</p>
+      </li>
+      <li data-reveal>
+        <span class="ritual__n">IV</span>
+        <h3>L’entretien</h3>
+        <p>Un rappel tous les six mois pour le retourner, et quinze ans de garantie sur la structure.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ CONSEILLER ============ -->
+<section class="advisor" id="conseiller" aria-labelledby="conseiller-titre">
+  <div class="wrap advisor__grid">
+    <div class="advisor__copy">
+      <p class="eyebrow">Conseiller privé</p>
+      <h2 class="h2" id="conseiller-titre">Un matelas à ce prix, <em>ça s’essaie.</em></h2>
+      <p>Un conseiller vous rappelle sous 24&nbsp;h pour comprendre votre sommeil, votre morphologie et votre lit, puis organise l’essai — en showroom, chez vous ou par visio.</p>
+      <dl class="advisor__info">
+        <div><dt>Showroom</dt><dd>Sur rendez-vous uniquement</dd></div>
+        <div><dt>À domicile</dt><dd>Un conseiller et ses échantillons</dd></div>
+        <div><dt>Rappel</dt><dd>Sous 24&nbsp;h, jours ouvrés</dd></div>
+      </dl>
+    </div>
+
+    <form class="form" data-form novalidate>
+      <div class="form__inner" data-form-inner>
+        <fieldset class="form__mode">
+          <legend>Je souhaite</legend>
+          <div class="seg seg--form">
+            <label><input type="radio" name="mode" value="Showroom" checked><span>Essai en showroom</span></label>
+            <label><input type="radio" name="mode" value="Domicile"><span>Visite à domicile</span></label>
+            <label><input type="radio" name="mode" value="Visio"><span>Rendez-vous visio</span></label>
+          </div>
+        </fieldset>
+        <div class="form__row">
+          <label class="field"><span>Prénom et nom</span><input type="text" name="nom" autocomplete="name" required></label>
+          <label class="field"><span>Téléphone</span><input type="tel" name="tel" autocomplete="tel" required></label>
+        </div>
+        <div class="form__row">
+          <label class="field"><span>E-mail</span><input type="email" name="email" autocomplete="email"></label>
+          <label class="field"><span>Ville</span><input type="text" name="ville" autocomplete="address-level2" required></label>
+        </div>
+        <label class="field"><span>Votre demande <i>(facultatif)</i></span><textarea name="message" rows="3" data-message></textarea></label>
+        <p class="form__err" data-form-err role="alert"></p>
+        <button class="btn btn--ink btn--block" type="submit"><span>Être rappelé</span></button>
+        <p class="form__legal">Vos coordonnées servent uniquement à vous recontacter. Jamais revendues.</p>
+      </div>
+      <div class="form__done" data-form-done hidden>
+        <svg><use href="#bee"/></svg>
+        <p class="form__done-title">Merci<span data-done-name></span>.</p>
+        <p>Votre demande est entre de bonnes mains. Un conseiller vous rappelle sous 24&nbsp;h.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq wrap" aria-labelledby="faq-titre">
+  <header class="sec-head sec-head--tight">
+    <div>
+      <p class="eyebrow">Questions</p>
+      <h2 class="h2" id="faq-titre">Avant de vous décider.</h2>
+    </div>
+  </header>
+  <div class="faq__list">
+    <details>
+      <summary>Comment fonctionnent les 100 nuits d’essai&nbsp;?</summary>
+      <p>Le matelas est livré et installé chez vous. Vous dormez dessus au moins trois semaines — le temps que le corps s’habitue. S’il ne vous convient pas avant la centième nuit, nous venons le reprendre.</p>
+    </details>
+    <details>
+      <summary>Pourquoi un matelas aussi cher&nbsp;?</summary>
+      <p>Parce que le crin de cheval, la laine mérinos et le latex naturel coûtent plus cher que la mousse, et qu’un matelas monté à la main demande des heures d’atelier. En contrepartie, il dure, il respire et il se retourne. Ramené à chaque nuit sur quinze ans, l’écart avec un matelas ordinaire est plus faible qu’on ne le pense.</p>
+    </details>
+    <details>
+      <summary>Faut-il le retourner&nbsp;?</summary>
+      <p>Oui, c’est ce qui le fait durer. Les deux faces sont finies à l’identique. Nous vous envoyons un rappel tous les six mois.</p>
+    </details>
+    <details>
+      <summary>Proposez-vous des dimensions sur mesure&nbsp;?</summary>
+      <p>Toutes les dimensions sont réalisables, y compris pour les lits anciens, les bateaux ou les cadres hors standard. Choisissez «&nbsp;Sur mesure&nbsp;» dans le configurateur&nbsp;: un conseiller établit le devis.</p>
+    </details>
+    <details>
+      <summary>Comment se passe le paiement en 10 fois&nbsp;?</summary>
+      <p>Le montant est réparti en dix mensualités égales, sans frais, sous réserve d’acceptation. La livraison et l’installation sont incluses.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ PIED DE PAGE ============ -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <div class="foot__letter">
+        <p class="eyebrow eyebrow--gilt">La lettre de la maison</p>
+        <p class="foot__lead">Peu de courriers, jamais de promotions criardes. Des nouvelles de l’atelier.</p>
+        <form class="foot__form" data-news novalidate>
+          <label class="sr" for="news-mail">Votre e-mail</label>
+          <input id="news-mail" type="email" placeholder="Votre e-mail" required>
+          <button type="submit">S’inscrire</button>
+        </form>
+        <p class="foot__ok" data-news-ok hidden>Merci. À très bientôt.</p>
+      </div>
+      <div class="foot__cols">
+        <div>
+          <p class="foot__h">Maison</p>
+          <a href="#collection">La collection</a>
+          <a href="#anatomie">Savoir-faire</a>
+          <a href="#rituel">Livraison et essai</a>
+        </div>
+        <div>
+          <p class="foot__h">Service</p>
+          <a href="#conseiller">Showroom privé</a>
+          <a href="#conseiller">Contact</a>
+          <a href="#top">Mentions légales</a>
+        </div>
+      </div>
+    </div>
+    <p class="foot__word" aria-hidden="true">NAPOLÉON</p>
+    <div class="foot__base">
+      <span>© 2026 Napoléon · Une maison du Groupe Cohesif</span>
+      <span class="foot__motto">Dormez comme un empereur.</span>
+    </div>
+  </div>
 </footer>
-</div>
 
-<script>
-(function(){
-var M=[
-{id:'consul',rank:'Ferme · 26 cm',name:'Le Consul',desc:'Ressorts ensachés, latex naturel, laine mérinos. La porte d’entrée de la maison, déjà au-dessus du reste.',spec:'5 couches',p:[690,790,990,1190]},
-{id:'austerlitz',rank:'Équilibré · 30 cm',name:'L’Austerlitz',desc:'Ajoute une couche de crin de cheval et un coutil capitonné main. Le plus choisi.',spec:'6 couches',p:[1090,1290,1590,1890]},
-{id:'empereur',rank:'Enveloppant · 34 cm',name:'L’Empereur',desc:'Double crin, soie et laine, ressorts 7 zones. Notre pièce maîtresse, numérotée.',spec:'7 couches',p:[1990,2490,2990,3490]}];
-var S=['90 × 190','140 × 190','160 × 200','180 × 200'];
-var st={m:2,s:1};
-function fmt(n){return n.toLocaleString('fr-FR')+' €';}
-var mw=document.querySelector('[data-models]'),sw=document.querySelector('[data-sizes]');
-function render(){
-mw.innerHTML='';sw.innerHTML='';
-M.forEach(function(m,i){var on=i===st.m;var b=document.createElement('button');b.type='button';
-b.style.cssText='text-align:left;font-family:inherit;cursor:pointer;padding:40px 36px;display:flex;flex-direction:column;gap:14px;min-height:360px;transition:background .35s,color .35s;border:1px solid '+(on?'#121A2B':'#DDD5C3')+';background:'+(on?'#121A2B':'#FFFDF8')+';color:'+(on?'#F3EFE6':'#121A2B');
-b.innerHTML='<span style="font-size:11px;letter-spacing:.28em;text-transform:uppercase;opacity:.75">'+m.rank+'</span><span style="font-family:\'Bodoni Moda\',serif;font-size:40px;line-height:1.1">'+m.name+'</span><span style="font-size:15px;line-height:1.65;opacity:.85">'+m.desc+'</span><span style="margin-top:auto;padding-top:20px;border-top:1px solid '+(on?'rgba(217,201,163,.35)':'#DDD5C3')+';display:flex;justify-content:space-between;font-size:13px;letter-spacing:.08em"><span>'+m.spec+'</span><span>dès '+fmt(m.p[0])+'</span></span>';
-b.onclick=function(){st.m=i;render();};mw.appendChild(b);});
-S.forEach(function(l,i){var on=i===st.s;var b=document.createElement('button');b.type='button';b.textContent=l;
-b.style.cssText='font-family:inherit;cursor:pointer;min-height:48px;padding:0 22px;font-size:14px;letter-spacing:.06em;border:1px solid '+(on?'#121A2B':'#C9BFA9')+';background:'+(on?'#121A2B':'transparent')+';color:'+(on?'#F3EFE6':'#121A2B');
-b.onclick=function(){st.s=i;render();};sw.appendChild(b);});
-var price=M[st.m].p[st.s];
-document.querySelector('[data-cur]').textContent=M[st.m].name;
-document.querySelector('[data-price]').textContent=fmt(price);
-document.querySelector('[data-monthly]').textContent=fmt(Math.round(price/10));
-}
-render();
-})();
-</script>
+<!-- ============ PANIER ============ -->
+<div class="veil" data-veil hidden></div>
+<aside class="cart" data-cart aria-label="Panier" aria-hidden="true">
+  <header class="cart__head">
+    <p>Votre panier</p>
+    <button type="button" class="cart__close" data-close-cart aria-label="Fermer le panier">Fermer</button>
+  </header>
+  <div class="cart__body" data-cart-body></div>
+  <footer class="cart__foot" data-cart-foot>
+    <div class="cart__total"><span>Total</span><span data-cart-total></span></div>
+    <p class="cart__sub" data-cart-sub></p>
+    <button type="button" class="btn btn--gilt btn--block" data-checkout><span>Valider avec un conseiller</span></button>
+    <p class="cart__note">Un conseiller confirme votre commande et le créneau de livraison sous 24&nbsp;h.</p>
+  </footer>
+</aside>
+
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+
+<script src="assets/js/main.js"></script>
 </body>
 </html>
